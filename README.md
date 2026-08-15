@@ -2,7 +2,7 @@
 
 🎓 **B.Sc. Cyber Forensics Student** | 🔐 **Cybersecurity Enthusiast** | 🛡️ **Aspiring Penetration Tester**
 
-I'm a Cyber Forensics student from India with a strong interest in **cybersecurity, ethical hacking, penetration testing, digital forensics, and security operations**.
+I'm a Cyber Forensics student from India with a strong interest in **cybersecurity, ethical hacking, penetration testing, and security operations**.
 
 I enjoy learning through hands-on labs, CTFs, cybersecurity projects, and practical security challenges. I'm continuously building my technical skills and documenting my learning journey here on GitHub.
 
